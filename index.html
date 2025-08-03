@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Ardian Wisnu Pradana</title>
+    <style>
+        /* CSS untuk tampilan klasik */
+        :root {
+            --primary-color: #3e3e3e;
+            --secondary-color: #f5f5f5;
+            --accent-color: #a58e65;
+            --font-family-serif: 'Georgia', serif;
+            --font-family-sans: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family-serif);
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        body.loaded {
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2em;
+        }
+
+        header {
+            text-align: center;
+            padding: 4em 0 2em;
+        }
+
+        header h1 {
+            font-family: var(--font-family-sans);
+            font-size: 3em;
+            margin: 0;
+            color: var(--accent-color);
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 0.5em;
+        }
+
+        .section {
+            background-color: #fff;
+            padding: 2em;
+            margin-bottom: 2em;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section h2 {
+            font-family: var(--font-family-sans);
+            font-size: 2em;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.5em;
+            margin-top: 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            margin-bottom: 0.8em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2em 0;
+            border-top: 1px solid #ccc;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        /* Responsif */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1em;
+            }
+            header h1 {
+                font-size: 2.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Ardian Wisnu Pradana</h1>
+            <p>Seorang pelajar yang bercita-cita menjadi Programmer</p>
+        </header>
+
+        <section id="about" class="section">
+            <h2>Tentang Saya</h2>
+            <ul>
+                <li><strong>Nama:</strong> Ardian Wisnu Pradana</li>
+                <li><strong>Tempat, Tanggal Lahir:</strong> Wonogiri, 30/12/2009</li>
+                <li><strong>Sekolah:</strong> SMKN 1 PRACIMANTORO</li>
+            </ul>
+        </section>
+
+        <section id="goals" class="section">
+            <h2>Cita-Cita & Hobi</h2>
+            <ul>
+                <li><strong>Cita-Cita:</strong> Programmer</li>
+                <li><strong>Hobi:</strong> Bermain game</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Ardian Wisnu Pradana. Semua hak dilindungi.</p>
+    </footer>
+
+    <script>
+        // JavaScript untuk efek transisi saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('loaded');
+        });
+    </script>
+
+</body>
+</html>
